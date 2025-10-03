@@ -1,0 +1,51 @@
+VPN Task Report
+
+Steps Performed
+
+1. Chose a VPN service: Installed and signed up for ProtonVPN, a reputable free VPN provider.
+
+
+2. Downloaded and installed client: Successfully installed the ProtonVPN desktop application.
+
+
+3. Connected to a VPN server: Connected to a server in Japan (JP-FREE#10).
+
+
+4. Verified IP address: Checked on whatismyipaddress.com and confirmed that the IP address changed to a Japanese location (Tokyo).
+
+
+5. Tested browsing: Browsed websites while connected to confirm that traffic was routed through the VPN.
+
+
+6. Compared speeds: After disconnecting, noted that browsing without VPN was faster compared to VPN-connected browsing.
+
+
+7. Researched encryption & privacy features: Learned that ProtonVPN uses AES-256 encryption, has a kill switch, DNS leak protection, and a no-logs policy to ensure privacy.
+
+
+
+Benefits of VPN
+
+Hides real IP address and location.
+
+Encrypts internet traffic for secure browsing, especially on public Wi-Fi.
+
+Helps bypass geo-restrictions and access blocked content.
+
+Provides anonymity and reduces online tracking.
+
+
+Limitations of VPN
+
+Free VPNs may have slower speeds and limited servers.
+
+Some free providers may log user activity or show ads.
+
+Not all VPNs can bypass strong restrictions (e.g., certain streaming services).
+
+Slightly reduced browsing speed due to encryption overhead.
+
+
+Conclusion
+
+The VPN was successfully installed, configured, and tested. The IP address changed from the original location to Japan, confirming VPN functionality. While VPNs provide strong privacy and security benefits, they also have limitations such as slower speeds and restricted features in free versions.
